@@ -11,7 +11,7 @@ import os
 # ---------------------------------
 #  Load model (once)
 # ---------------------------------
-@st.cache_resource
+"""@st.cache_resource
 def load_model():
     MODEL_PATH = "models/resnet18_rlvs.pth"
     device = torch.device("cuda" if torch.cuda.is_available() else "cpu")
@@ -23,6 +23,7 @@ def load_model():
     model = model.to(device)
     model.eval()
     return model, device
+"""
 
 # ---------------------------------
 # ⚙️ Frame preprocessing
@@ -37,6 +38,7 @@ transform = transforms.Compose([
 # ---------------------------------
 # 🎥 Inference function
 # ---------------------------------
+"""
 def evaluate_video(video_path, model, device, frame_interval=2):
     cap = cv2.VideoCapture(video_path)
     if not cap.isOpened():
@@ -92,7 +94,7 @@ def evaluate_video(video_path, model, device, frame_interval=2):
     }
 
     return result
-
+"""
 # ---------------------------------
 # 🌐 Streamlit UI
 # ---------------------------------

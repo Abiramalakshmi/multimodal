@@ -1,0 +1,301 @@
+sample_id,wav_path,audio_label,text_label,transcript
+V_100,data/audio_raw\fight\V_100.wav,1,0,The pressure!
+V_101,data/audio_raw\fight\V_101.wav,1,-1,Oh
+V_103,data/audio_raw\fight\V_103.wav,1,1,I'm gonna get the fuck up
+V_104,data/audio_raw\fight\V_104.wav,1,0,Thank you
+V_105,data/audio_raw\fight\V_105.wav,1,0,"Oh, my gosh."
+V_107,data/audio_raw\fight\V_107.wav,1,1,Oh my god! What the fuck?
+V_108,data/audio_raw\fight\V_108.wav,1,0,Thank you for watching! 
+V_109,data/audio_raw\fight\V_109.wav,1,0,What's up?
+V_11,data/audio_raw\fight\V_11.wav,1,1, I don't know.
+V_110,data/audio_raw\fight\V_110.wav,1,0,"It's on, you can know who to put."
+V_111,data/audio_raw\fight\V_111.wav,1,0,Oh my gosh.
+V_114,data/audio_raw\fight\V_114.wav,1,0,"Oh, shit!"
+V_115,data/audio_raw\fight\V_115.wav,1,0,Thank you guys so much for watching!
+V_116,data/audio_raw\fight\V_116.wav,1,1,Fuck your head! Get that nigga chain!
+V_117,data/audio_raw\fight\V_117.wav,1,-1,hey
+V_118,data/audio_raw\fight\V_118.wav,1,0, I'm gonna go
+V_119,data/audio_raw\fight\V_119.wav,1,0,I'm out!
+V_12,data/audio_raw\fight\V_12.wav,1,1,"To me, I'm gonna fuck about getting here. I'm gonna have to help you."
+V_121,data/audio_raw\fight\V_121.wav,1,-1,""""""
+V_122,data/audio_raw\fight\V_122.wav,1,0,We're going to go.
+V_123,data/audio_raw\fight\V_123.wav,1,-1,""""""
+V_124,data/audio_raw\fight\V_124.wav,1,-1,""""""
+V_125,data/audio_raw\fight\V_125.wav,1,-1,"oh,"
+V_126,data/audio_raw\fight\V_126.wav,1,0,What's up?
+V_127,data/audio_raw\fight\V_127.wav,1,-1,"Oh, shit."
+V_128,data/audio_raw\fight\V_128.wav,1,0,You know what I mean?
+V_129,data/audio_raw\fight\V_129.wav,1,0,You too.
+V_13,data/audio_raw\fight\V_13.wav,1,0,Oh my god.
+V_130,data/audio_raw\fight\V_130.wav,1,0,"Oh, my gosh."
+V_131,data/audio_raw\fight\V_131.wav,1,0,We'll just need my aim. Get the glue to just need my aim.
+V_132,data/audio_raw\fight\V_132.wav,1,-1,"no,"
+V_133,data/audio_raw\fight\V_133.wav,1,0,No! You see me stay for a while. Let's get out of here.
+V_134,data/audio_raw\fight\V_134.wav,1,0,"whoa,"
+V_135,data/audio_raw\fight\V_135.wav,1,-1," yeah,"
+V_136,data/audio_raw\fight\V_136.wav,1,0,Stop the face! We in there. World's five inches.
+V_137,data/audio_raw\fight\V_137.wav,1,0,Don't happen to me.
+V_138,data/audio_raw\fight\V_138.wav,1,0,We're here!
+V_139,data/audio_raw\fight\V_139.wav,1,0,That's it!
+V_14,data/audio_raw\fight\V_14.wav,1,-1,""""""
+V_141,data/audio_raw\fight\V_141.wav,1,0,but I don't know if it's good
+V_142,data/audio_raw\fight\V_142.wav,1,-1,""""""
+V_143,data/audio_raw\fight\V_143.wav,1,-1,yeah
+V_144,data/audio_raw\fight\V_144.wav,1,0,Happy New York!
+V_145,data/audio_raw\fight\V_145.wav,1,0,I don't know. 
+V_146,data/audio_raw\fight\V_146.wav,1,0,shatty
+V_147,data/audio_raw\fight\V_147.wav,1,0,I can't exist!
+V_148,data/audio_raw\fight\V_148.wav,1,0,He's stuck.
+V_149,data/audio_raw\fight\V_149.wav,1,1,You're not gonna touch me!
+V_15,data/audio_raw\fight\V_15.wav,1,0,"That's it, man."
+V_150,data/audio_raw\fight\V_150.wav,1,1,"Now, I'll kill you a simple thing, I look good."
+V_151,data/audio_raw\fight\V_151.wav,1,1,"No, don't"
+V_154,data/audio_raw\fight\V_154.wav,1,0,"Oh, my God."
+V_155,data/audio_raw\fight\V_155.wav,1,0,"Find out, all time out, find out, police."
+V_156,data/audio_raw\fight\V_156.wav,1,-1,""""""
+V_157,data/audio_raw\fight\V_157.wav,1,-1,""""""
+V_159,data/audio_raw\fight\V_159.wav,1,-1,""""""
+V_160,data/audio_raw\fight\V_160.wav,1,-1,""""""
+V_161,data/audio_raw\fight\V_161.wav,1,-1,""""""
+V_162,data/audio_raw\fight\V_162.wav,1,-1,""""""
+V_163,data/audio_raw\fight\V_163.wav,1,-1,""""""
+V_164,data/audio_raw\fight\V_164.wav,1,-1,""""""
+V_165,data/audio_raw\fight\V_165.wav,1,-1,""""""
+V_166,data/audio_raw\fight\V_166.wav,1,-1,""""""
+V_167,data/audio_raw\fight\V_167.wav,1,-1,""""""
+V_168,data/audio_raw\fight\V_168.wav,1,-1,""""""
+V_169,data/audio_raw\fight\V_169.wav,1,-1,""""""
+V_17,data/audio_raw\fight\V_17.wav,1,0,"Yeah, I'll never record it."
+V_170,data/audio_raw\fight\V_170.wav,1,-1,""""""
+V_172,data/audio_raw\fight\V_172.wav,1,-1,""""""
+V_173,data/audio_raw\fight\V_173.wav,1,-1,""""""
+V_174,data/audio_raw\fight\V_174.wav,1,-1,"Whoops! Whoa, whoa, whoa, whoa."
+V_175,data/audio_raw\fight\V_175.wav,1,0,whoa
+V_176,data/audio_raw\fight\V_176.wav,1,0,"Alrighty, time to get out of my nose."
+V_177,data/audio_raw\fight\V_177.wav,1,-1,""""""
+V_178,data/audio_raw\fight\V_178.wav,1,-1,yeah
+V_179,data/audio_raw\fight\V_179.wav,1,0,You know another buddy?
+V_180,data/audio_raw\fight\V_180.wav,1,-1,That's it. 
+V_182,data/audio_raw\fight\V_182.wav,1,-1,Yeah.
+V_183,data/audio_raw\fight\V_183.wav,1,0,Sports champion rise.
+V_184,data/audio_raw\fight\V_184.wav,1,-1,no
+V_186,data/audio_raw\fight\V_186.wav,1,0,Come on
+V_187,data/audio_raw\fight\V_187.wav,1,-1,"Okay, go"
+V_189,data/audio_raw\fight\V_189.wav,1,1,Fuck you! Fuck you!
+V_190,data/audio_raw\fight\V_190.wav,1,-1,Why?
+V_191,data/audio_raw\fight\V_191.wav,1,1,"You got him, you got him this, ain't you guys? Oh, done. It's great to have him."
+V_192,data/audio_raw\fight\V_192.wav,1,-1,""""""
+V_193,data/audio_raw\fight\V_193.wav,1,0,We did it
+V_194,data/audio_raw\fight\V_194.wav,1,0,Oh my gosh! 
+V_195,data/audio_raw\fight\V_195.wav,1,-1,oh
+V_196,data/audio_raw\fight\V_196.wav,1,0,"Yay, nice! Oh, long to do!"
+V_197,data/audio_raw\fight\V_197.wav,1,1,She's gonna have to get out!
+V_198,data/audio_raw\fight\V_198.wav,1,0,She's gonna have to get out!
+V_199,data/audio_raw\fight\V_199.wav,1,-1,oh no
+V_200,data/audio_raw\fight\V_200.wav,1,1,"Oh, he's not finished yet. Here we go."
+V_201,data/audio_raw\fight\V_201.wav,1,0,Thank you so much.
+V_202,data/audio_raw\fight\V_202.wav,1,-1,Oh my gosh.
+V_204,data/audio_raw\fight\V_204.wav,1,0,"Yes, let's do it again."
+V_205,data/audio_raw\fight\V_205.wav,1,-1,hey
+V_206,data/audio_raw\fight\V_206.wav,1,-1,"Oh, yeah, oh, yeah, oh, yeah"
+V_207,data/audio_raw\fight\V_207.wav,1,-1,hey
+V_208,data/audio_raw\fight\V_208.wav,1,0,"We go, huh?"
+V_21,data/audio_raw\fight\V_21.wav,1,-1,hey
+V_210,data/audio_raw\fight\V_210.wav,1,-1,hey
+V_211,data/audio_raw\fight\V_211.wav,1,0,We're here
+V_212,data/audio_raw\fight\V_212.wav,1,-1,oh
+V_214,data/audio_raw\fight\V_214.wav,1,0,World War! Oh! There it is! There it is!
+V_216,data/audio_raw\fight\V_216.wav,1,0,"Hey, don't get too close to you. Don't get too close, dog."
+V_217,data/audio_raw\fight\V_217.wav,1,1,"Hey, what the fuck? Oh, fuck."
+V_219,data/audio_raw\fight\V_219.wav,1,0,"Hey, what's up?"
+V_220,data/audio_raw\fight\V_220.wav,1,0,I need to go!
+V_221,data/audio_raw\fight\V_221.wav,1,0,Are you all done?
+V_222,data/audio_raw\fight\V_222.wav,1,0,"There we go, "
+V_223,data/audio_raw\fight\V_223.wav,1,0,I'M FALL! What? What? What? What?
+V_224,data/audio_raw\fight\V_224.wav,1,0,"Make him a mama, I gotta save him!"
+V_225,data/audio_raw\fight\V_225.wav,1,-1,hey
+V_226,data/audio_raw\fight\V_226.wav,1,0,"Keep walking, ready?"
+V_227,data/audio_raw\fight\V_227.wav,1,0,Ooh.
+V_228,data/audio_raw\fight\V_228.wav,1,0,"Hey, let it up! Hey, let the shit up!"
+V_229,data/audio_raw\fight\V_229.wav,1,0,Thank you.
+V_23,data/audio_raw\fight\V_23.wav,1,-1,Thank you.
+V_230,data/audio_raw\fight\V_230.wav,1,0,"Oh my gosh, that's so good. Whoo! Whoo!"
+V_231,data/audio_raw\fight\V_231.wav,1,-1,AHH!
+V_232,data/audio_raw\fight\V_232.wav,1,0,AHH!
+V_234,data/audio_raw\fight\V_234.wav,1,-1,OH
+V_236,data/audio_raw\fight\V_236.wav,1,0,My hair!
+V_237,data/audio_raw\fight\V_237.wav,1,0,"What a chassis, home chassis!"
+V_238,data/audio_raw\fight\V_238.wav,1,0,"You gotta put it here at home. All right, please cut this. All right, we gon' cut it."
+V_239,data/audio_raw\fight\V_239.wav,1,1,"Fuck! Fuck! Fuck! Look at you, I'm quiet!"
+V_241,data/audio_raw\fight\V_241.wav,1,-1,OHH
+V_242,data/audio_raw\fight\V_242.wav,1,-1,Whoa!
+V_243,data/audio_raw\fight\V_243.wav,1,-1,OH MY GOD
+V_245,data/audio_raw\fight\V_245.wav,1,0,"Oh, come here. Oh, I don't think so."
+V_246,data/audio_raw\fight\V_246.wav,1,-1,YEAH
+V_247,data/audio_raw\fight\V_247.wav,1,-1,hey
+V_248,data/audio_raw\fight\V_248.wav,1,-1,c'mon
+V_249,data/audio_raw\fight\V_249.wav,1,-1,yeah
+V_25,data/audio_raw\fight\V_25.wav,1,-1,ooh
+V_250,data/audio_raw\fight\V_250.wav,1,-1,no
+V_252,data/audio_raw\fight\V_252.wav,1,-1,oh my god
+V_253,data/audio_raw\fight\V_253.wav,1,0,"Yeah, just let him keep going. Don't break it up. Don't break it up."
+V_254,data/audio_raw\fight\V_254.wav,1,-1,"Yeah, just let him keep going. Don't break it up. Don't break it up."
+V_256,data/audio_raw\fight\V_256.wav,1,-1,Oh!
+V_257,data/audio_raw\fight\V_257.wav,1,0,I'll see you next time. Bye.
+V_258,data/audio_raw\fight\V_258.wav,1,-1,Ooh!
+V_26,data/audio_raw\fight\V_26.wav,1,-1,oh
+V_260,data/audio_raw\fight\V_260.wav,1,-1,Ooh. Ooh. Ooh.
+V_261,data/audio_raw\fight\V_261.wav,1,-1,no
+V_263,data/audio_raw\fight\V_263.wav,1,0,"Hey, stop! Here come on."
+V_266,data/audio_raw\fight\V_266.wav,1,-1,Oh
+V_267,data/audio_raw\fight\V_267.wav,1,0,What's going on?
+V_269,data/audio_raw\fight\V_269.wav,1,0, That's what I'm going to do
+V_27,data/audio_raw\fight\V_27.wav,1,-1,Let's go
+V_271,data/audio_raw\fight\V_271.wav,1,0,"One, one, two, one!"
+V_272,data/audio_raw\fight\V_272.wav,1,9,"Let's go, let's go"
+V_274,data/audio_raw\fight\V_274.wav,1,-1,""""""
+V_275,data/audio_raw\fight\V_275.wav,1,-1,""""""
+V_276,data/audio_raw\fight\V_276.wav,1,0,I am coming!
+V_277,data/audio_raw\fight\V_277.wav,1,-1,oh yeah
+V_278,data/audio_raw\fight\V_278.wav,1,-1,yeah
+V_279,data/audio_raw\fight\V_279.wav,1,-1,That is needed
+V_280,data/audio_raw\fight\V_280.wav,1,0,I don't want to get out of here.
+V_281,data/audio_raw\fight\V_281.wav,1,0,Thank you very much. Thank you very much. Thank you very much.
+V_282,data/audio_raw\fight\V_282.wav,1,0,Thank you! Thank you!
+V_283,data/audio_raw\fight\V_283.wav,1,0,And Brandon Dillon.
+V_284,data/audio_raw\fight\V_284.wav,1,-1,yeah
+V_285,data/audio_raw\fight\V_285.wav,1,-1,for one another and there's no doubt that the Detroit bench should not like the hit by David Bakis.
+V_286,data/audio_raw\fight\V_286.wav,1,-1,yeah
+V_287,data/audio_raw\fight\V_287.wav,1,-1,yeah
+V_288,data/audio_raw\fight\V_288.wav,1,-1,yeah
+V_289,data/audio_raw\fight\V_289.wav,1,0,One place that the Missouri will fight the jury in May.
+V_290,data/audio_raw\fight\V_290.wav,1,-1,yeah
+V_291,data/audio_raw\fight\V_291.wav,1,-1,"100, 50"
+V_292,data/audio_raw\fight\V_292.wav,1,0,for one another and there's no doubt that the Detroit bench should not like the hit by David Bakis.
+V_293,data/audio_raw\fight\V_293.wav,1,0,with the rights and feeding a couple to Tom Wilson his way down to the deck.
+V_295,data/audio_raw\fight\V_295.wav,1,0,"And it's got fire, it's been the good supports."
+V_296,data/audio_raw\fight\V_296.wav,1,0,"Longer, right from Biazza, as Andrea can see close."
+V_297,data/audio_raw\fight\V_297.wav,1,-1,yeah
+V_299,data/audio_raw\fight\V_299.wav,1,-1,yeah
+V_30,data/audio_raw\fight\V_30.wav,1,-1,Oh!
+V_300,data/audio_raw\fight\V_300.wav,1,-1,yeah
+V_301,data/audio_raw\fight\V_301.wav,1,0,"We went as a date of the men said, okay, I have a dance tonight."
+V_302,data/audio_raw\fight\V_302.wav,1,0,So that time he goes to the left this time Andrea stays on his
+V_303,data/audio_raw\fight\V_303.wav,1,0,There's back to teach Victoria got a right hand in there and in another right
+V_304,data/audio_raw\fight\V_304.wav,1,-1,yeah
+V_305,data/audio_raw\fight\V_305.wav,1,-1,yeah
+V_307,data/audio_raw\fight\V_307.wav,1,0,That's gone. He takes that helmet off and takes it.
+V_308,data/audio_raw\fight\V_308.wav,1,-1,yeah
+V_309,data/audio_raw\fight\V_309.wav,1,-1,yeah
+V_311,data/audio_raw\fight\V_311.wav,1,-1,yeah
+V_316,data/audio_raw\fight\V_316.wav,1,0,"For BX, it's good tilt from the yard and re-off, it's alright."
+V_317,data/audio_raw\fight\V_317.wav,1,-1,yeah
+V_318,data/audio_raw\fight\V_318.wav,1,-1,yeah
+V_319,data/audio_raw\fight\V_319.wav,1,-1,yeah
+V_32,data/audio_raw\fight\V_32.wav,1,0,"I'm gonna run it, yeah"
+V_320,data/audio_raw\fight\V_320.wav,1,-1,yeah
+V_321,data/audio_raw\fight\V_321.wav,1,0,And after Yudis goes by you and now they'll trade.
+V_322,data/audio_raw\fight\V_322.wav,1,0,We'll see you next time.
+V_324,data/audio_raw\fight\V_324.wav,1,-1,yeah
+V_325,data/audio_raw\fight\V_325.wav,1,-1,yeah
+V_326,data/audio_raw\fight\V_326.wav,1,0,Wilson throwing a right of them proffer to hammer too long.
+V_327,data/audio_raw\fight\V_327.wav,1,0,to fight for you over the top of the right. Who is in a bad position?
+V_33,data/audio_raw\fight\V_33.wav,1,0, I'm sorry
+V_330,data/audio_raw\fight\V_330.wav,1,0,Now my hands for Biaksa knocks the helmet off of Andrea and he swings through.
+V_332,data/audio_raw\fight\V_332.wav,1,0,and Kobe back at the jeweler and they're gonna go for it and take a while to take care of
+V_333,data/audio_raw\fight\V_333.wav,1,1,"He's looking back to the warehouse park where they get to the lake, hit the villain, and he said,"
+V_334,data/audio_raw\fight\V_334.wav,1,-1,Thank you. Thank you. 
+V_335,data/audio_raw\fight\V_335.wav,1,0,"Hey get off my car, get off my car!"
+V_337,data/audio_raw\fight\V_337.wav,1,-1,Oh my god!
+V_338,data/audio_raw\fight\V_338.wav,1,-1,"Oh, shit! Oh, shit! Oh, shit!"
+V_339,data/audio_raw\fight\V_339.wav,1,0,We need to go to the other side
+V_34,data/audio_raw\fight\V_34.wav,1,0,"We love white now, also my job is It's funny, I love white now"
+V_340,data/audio_raw\fight\V_340.wav,1,-1,I'm so sorry.
+V_341,data/audio_raw\fight\V_341.wav,1,0,"Oh, okay, everybody! Bye!"
+V_342,data/audio_raw\fight\V_342.wav,1,0,All right. All right.
+V_343,data/audio_raw\fight\V_343.wav,1,0,I'm going to take a look at that.
+V_344,data/audio_raw\fight\V_344.wav,1,-1,That's it. That's it
+V_345,data/audio_raw\fight\V_345.wav,1,-1,Yup!
+V_346,data/audio_raw\fight\V_346.wav,1,-1,"Oh, yeah!"
+V_347,data/audio_raw\fight\V_347.wav,1,1, Get out of that way!
+V_348,data/audio_raw\fight\V_348.wav,1,-1,"Oh, my God. "
+V_349,data/audio_raw\fight\V_349.wav,1,-1,What?
+V_35,data/audio_raw\fight\V_35.wav,1,-1,hey
+V_351,data/audio_raw\fight\V_351.wav,1,-1,All right.
+V_352,data/audio_raw\fight\V_352.wav,1,-1,Thank you very much.
+V_353,data/audio_raw\fight\V_353.wav,1,-1,Yeah!
+V_355,data/audio_raw\fight\V_355.wav,1,-1,""""""
+V_358,data/audio_raw\fight\V_358.wav,1,-1,""""""
+V_359,data/audio_raw\fight\V_359.wav,1,-1,""""""
+V_36,data/audio_raw\fight\V_36.wav,1,0,Give it cheese if you brought up a game in love. They tell me it's a problem. I'm making money.
+V_360,data/audio_raw\fight\V_360.wav,1,-1,""""""
+V_361,data/audio_raw\fight\V_361.wav,1,-1,""""""
+V_362,data/audio_raw\fight\V_362.wav,1,0,I think I'm gonna win. I think it's awesome.
+V_363,data/audio_raw\fight\V_363.wav,1,0,"I mean, I'll give it up."
+V_364,data/audio_raw\fight\V_364.wav,1,0,"Get up, Rupa!"
+V_365,data/audio_raw\fight\V_365.wav,1,0,You are here. I want you to ask. There you go. I love you. I love you. I love you.
+V_366,data/audio_raw\fight\V_366.wav,1,0,"One, two, three."
+V_367,data/audio_raw\fight\V_367.wav,1,-1,""""""
+V_368,data/audio_raw\fight\V_368.wav,1,1,You film to the date that I plot You'll never say that I'm not killing them Cause when I am not
+V_369,data/audio_raw\fight\V_369.wav,1,-1,yay
+V_37,data/audio_raw\fight\V_37.wav,1,0,The problem I give them a coup with the fresh new album right now
+V_370,data/audio_raw\fight\V_370.wav,1,0,I'm going to take a look at it.
+V_371,data/audio_raw\fight\V_371.wav,1,-1,""""""
+V_372,data/audio_raw\fight\V_372.wav,1,0,All right.
+V_373,data/audio_raw\fight\V_373.wav,1,0,"My lady,"
+V_374,data/audio_raw\fight\V_374.wav,1,0,Thank you so much for watching!
+V_375,data/audio_raw\fight\V_375.wav,1,-1,""""""
+V_377,data/audio_raw\fight\V_377.wav,1,1,I really fucking buy a dragon!
+V_378,data/audio_raw\fight\V_378.wav,1,-1,W-W
+V_379,data/audio_raw\fight\V_379.wav,1,-1,""""""
+V_38,data/audio_raw\fight\V_38.wav,1,-1,"I hope you can find me, I hope you can find me, I'm my name kick"
+V_380,data/audio_raw\fight\V_380.wav,1,0,""""""
+V_381,data/audio_raw\fight\V_381.wav,1,0,"Oh, it's me"
+V_382,data/audio_raw\fight\V_382.wav,1,-1,""""""
+V_383,data/audio_raw\fight\V_383.wav,1,-1,""""""
+V_384,data/audio_raw\fight\V_384.wav,1,-1,Oh my god.
+V_386,data/audio_raw\fight\V_386.wav,1,-1,Right! Get in it!
+V_387,data/audio_raw\fight\V_387.wav,1,-1,Yeah! Look at this!
+V_388,data/audio_raw\fight\V_388.wav,1,-1,all right
+V_39,data/audio_raw\fight\V_39.wav,1,0,"Yeah, I hope we can find it I'm my name keeps going worldwide now, so my day"
+V_390,data/audio_raw\fight\V_390.wav,1,-1,oh
+V_391,data/audio_raw\fight\V_391.wav,1,-1,Oh my god!
+V_395,data/audio_raw\fight\V_395.wav,1,0,"Yeah, for the brand new."
+V_396,data/audio_raw\fight\V_396.wav,1,0,We're dead
+V_397,data/audio_raw\fight\V_397.wav,1,-1,Pan…
+V_398,data/audio_raw\fight\V_398.wav,1,-1,""""""
+V_399,data/audio_raw\fight\V_399.wav,1,0,I'm pretty cars and scones getting the licks in the back
+V_40,data/audio_raw\fight\V_40.wav,1,0,"I'm gonna run it down, throw a voice here, bring the heat, yeah, I hope we can find it."
+V_400,data/audio_raw\fight\V_400.wav,1,0,"All right, let's go, let's go"
+V_401,data/audio_raw\fight\V_401.wav,1,0,"Check the door, don't finish in the break, fuckin' up, see you soon, there we go, I'll be..."
+V_402,data/audio_raw\fight\V_402.wav,1,0,You can't let me get it. I got brother jacks. I can come out of that city.
+V_405,data/audio_raw\fight\V_405.wav,1,0,I'll see you guys in the next one.
+V_406,data/audio_raw\fight\V_406.wav,1,-1,Hey!
+V_409,data/audio_raw\fight\V_409.wav,1,0,"In the loose, in the bun, in the chain, like it's six, five, eight, see, then like a bun."
+V_41,data/audio_raw\fight\V_41.wav,1,-1,oh yeah
+V_410,data/audio_raw\fight\V_410.wav,1,-1,That's what
+V_411,data/audio_raw\fight\V_411.wav,1,-1,"Thank you, thank you for being here"
+V_412,data/audio_raw\fight\V_412.wav,1,-1,Ben
+V_414,data/audio_raw\fight\V_414.wav,1,0,"I got broads in Atlanta, she's just a deal, pretty cog."
+V_415,data/audio_raw\fight\V_415.wav,1,-1,Thank you.
+V_416,data/audio_raw\fight\V_416.wav,1,0,Good job! I'm moving it!
+V_417,data/audio_raw\fight\V_417.wav,1,0,I don't think I'll do it.
+V_418,data/audio_raw\fight\V_418.wav,1,0,"Oh, that's a stupid thing. Oh, no"
+V_419,data/audio_raw\fight\V_419.wav,1,0,That's a good one.
+V_42,data/audio_raw\fight\V_42.wav,1,0,So my job is to say it's funny I know
+V_420,data/audio_raw\fight\V_420.wav,1,0,Cheers!
+V_421,data/audio_raw\fight\V_421.wav,1,-1,okay yay
+V_422,data/audio_raw\fight\V_422.wav,1,0,please
+V_423,data/audio_raw\fight\V_423.wav,1,0,I have the world yet! The fact that the world yet is new!
+V_424,data/audio_raw\fight\V_424.wav,1,0,Get in there. Ooh.
+V_425,data/audio_raw\fight\V_425.wav,1,-1,""""""
+V_427,data/audio_raw\fight\V_427.wav,1,0,"ability to control our own emotions, road rage, Steve here, engaging with Norman."
+V_428,data/audio_raw\fight\V_428.wav,1,0,that it's confusing the road rage Steve and watch. Pink left hand
+V_429,data/audio_raw\fight\V_429.wav,1,0,"Oh, please. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me a leg. Give me"
+V_43,data/audio_raw\fight\V_43.wav,1,0,It's a nice way!
+V_431,data/audio_raw\fight\V_431.wav,1,-1,yay
+V_432,data/audio_raw\fight\V_432.wav,1,-1,"Yes, it was"
+V_433,data/audio_raw\fight\V_433.wav,1,-1,I'll do it!
+V_436,data/audio_raw\fight\V_436.wav,1,-1,"oh, oh"
+V_437,data/audio_raw\fight\V_437.wav,1,0,Let the heck out!
+V_439,data/audio_raw\fight\V_439.wav,1,0,Get off the bar! We are safe! 
